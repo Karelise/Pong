@@ -22,6 +22,7 @@ def ball_movement():
             # TODO Task 2: Fix score to increase by 1
             score += 1 # Increase player score
             ball_speed_y *= -1  # Reverse ball's vertical direction
+            ball_speed_x *= 2   # Increase the ball's speed
             # TODO Task 3: Increase the ball's speed by x
 
     # Ball collision with top boundary
