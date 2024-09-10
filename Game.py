@@ -71,7 +71,10 @@ pygame.display.set_caption('Pong')  # Set window title
 # Colors
 light_grey = (200, 200, 200)
 red = (255, 0, 0)
-bg_color = pygame.Color('grey12')
+cyan = (0,200,200)
+cream = (255,253,208)
+dark_blue = (0,0, 100)
+bg_color = pygame.Color(cream)
 
 # Game Rectangles (ball and player paddle)
 ball = pygame.Rect(screen_width / 2 - 15, screen_height / 2 - 15, 30, 30)  # Ball (centered)
@@ -116,11 +119,12 @@ while True:
 
     # Visuals
     screen.fill(bg_color)  # Clear screen with background color
-    pygame.draw.rect(screen, light_grey, player)  # Draw player paddle
+    pygame.draw.rect(screen, dark_blue, player)  # Draw player paddle
     # TODO Task 1: Change color of the ball
-    pygame.draw.ellipse(screen, light_grey, ball)  # Draw ball
+    pygame.draw.ellipse(screen, cyan, ball)  # Draw ball
     player_text = basic_font.render(f'{score}', False, light_grey)  # Render player score
     screen.blit(player_text, (screen_width/2 - 15, 10))  # Display score on screen
+
 
     # Update display
     pygame.display.flip()
